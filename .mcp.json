@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "testing": {
+			"type": "stdio",
+			"command": "npx",
+			"args": ["tsx", "/Users/honza/git/jan-beranek/testing-mcp/src/index.ts"],
+			"env": {
+				"TRANSPORT": "stdio",
+				"LOG_LEVEL": "error"
+			}
+		}
+  }
+}
