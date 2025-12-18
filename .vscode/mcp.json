@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "testing-mcp": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["--yes", "@jan-beranek/testing-mcp"],
+      "env": {
+        "TRANSPORT": "stdio",
+        "LOG_LEVEL": "error"
+      }
+    }
+  }
+}
